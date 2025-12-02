@@ -1,0 +1,106 @@
+{
+  "cookies": [
+    {
+      "name": "did",
+      "value": "s%3Av0%3A52bcc855-96de-4cc6-9a0c-07359226db82.t059VFIcrK%2F2rW5w7LCIHEDpgI0p14vTbREvLolAAjw",
+      "domain": "dev-z313buc58plo47ub.us.auth0.com",
+      "path": "/",
+      "expires": 1795009296,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "did_compat",
+      "value": "s%3Av0%3A52bcc855-96de-4cc6-9a0c-07359226db82.t059VFIcrK%2F2rW5w7LCIHEDpgI0p14vTbREvLolAAjw",
+      "domain": "dev-z313buc58plo47ub.us.auth0.com",
+      "path": "/",
+      "expires": 1795009296,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_csrf",
+      "value": "9Ck3e07gsxMUNnWigjAXFz0C",
+      "domain": "dev-z313buc58plo47ub.us.auth0.com",
+      "path": "/usernamepassword/login",
+      "expires": 1764315697.36,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "auth0",
+      "value": "s%3A8uD6NCSK3_YU-fDN42xPFWb7YtGxU5CH.TnM0RjxvkfDwGAOKpHArWte%2BZtgkuIl76Ko7r8q31hY",
+      "domain": "dev-z313buc58plo47ub.us.auth0.com",
+      "path": "/",
+      "expires": 1763710901,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "auth0_compat",
+      "value": "s%3A8uD6NCSK3_YU-fDN42xPFWb7YtGxU5CH.TnM0RjxvkfDwGAOKpHArWte%2BZtgkuIl76Ko7r8q31hY",
+      "domain": "dev-z313buc58plo47ub.us.auth0.com",
+      "path": "/",
+      "expires": 1763710901,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_legacy_auth0.Plcbk9gXDTYkYEyhrekVcpQg6H0eYjzv.is.authenticated",
+      "value": "true",
+      "domain": "et-ci-test-abpa-ui.azurewebsites.net",
+      "path": "/",
+      "expires": 1763538110,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "auth0.Plcbk9gXDTYkYEyhrekVcpQg6H0eYjzv.is.authenticated",
+      "value": "true",
+      "domain": "et-ci-test-abpa-ui.azurewebsites.net",
+      "path": "/",
+      "expires": 1763538110,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://et-ci-test-abpa-ui.azurewebsites.net",
+      "localStorage": [
+        {
+          "name": "@@auth0spajs@@::Plcbk9gXDTYkYEyhrekVcpQg6H0eYjzv::default::openid profile email offline_access",
+          "value": "{\"body\":{\"access_token\":\"eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwiaXNzIjoiaHR0cHM6Ly9kZXYtejMxM2J1YzU4cGxvNDd1Yi51cy5hdXRoMC5jb20vIn0..ZGAYd1g5MkHHn3pK.FQqulE2K-st-aMQQfZxe0pkHt_csjyTjBYmWIRM9EhcUX-_bNgufaIsiO4GxX7Aw5LNcC3k9Jq5WnOGFxuLxOCdJH404ZIUrTyzJpZ71BRETWDV4eDkKawVNupTCffpWjMca_OkGMdWZ_6Qh4oL1bKxaJfP3a8WoGC1xuiaEmIepcZkF3T6d053EH7bqe4doXEFs5sJDjtOPp3NPrxPvy9ZSzAvZ4WrIxOmZPaX8vZlsr5BkpBG13RLL56zjEtxDFA7QQSeAkBKKyMkvyR0yvZUmD9yZzUOGqpJ4gIizLLCySrjaW_1papVh7gltdfxXkkhGbhIgtjpj4VF3PzMSfUQYkB6r2Pg2kOjcLh0CHB0I.TJIzSnhzVfO6BQGx04Bi7w\",\"refresh_token\":\"v1.MZ4Os5PEgDrfi1uMmdgVAjOqVm3KG5IT8iZ8JaaseVKQgUAnMdTNyDropXbLwzhw6yHPDuu51miWIBH_QvXBM1c\",\"scope\":\"openid profile email offline_access\",\"expires_in\":86400,\"token_type\":\"Bearer\",\"audience\":\"default\",\"oauthTokenScope\":\"openid profile email offline_access\",\"client_id\":\"Plcbk9gXDTYkYEyhrekVcpQg6H0eYjzv\"},\"expiresAt\":1763538110}"
+        },
+        {
+          "name": "userType",
+          "value": "Owner"
+        },
+        {
+          "name": "@@auth0spajs@@::Plcbk9gXDTYkYEyhrekVcpQg6H0eYjzv::@@user@@",
+          "value": "{\"id_token\":\"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImtfVlJuZV9ZSDY1dVZrdmZxV3doSiJ9.eyJnaXZlbl9uYW1lIjoiRVQiLCJmYW1pbHlfbmFtZSI6IkFkbWluIiwibmlja25hbWUiOiJldGFkbWluIiwibmFtZSI6ImV0YWRtaW5AZ21haWwuY29tIiwicGljdHVyZSI6Imh0dHBzOi8vcy5ncmF2YXRhci5jb20vYXZhdGFyLzJmZDIwMGM0NjJmMDRlOTQ4ZTEzYTg0MjJhZjAxNGQ5P3M9NDgwJnI9cGcmZD1odHRwcyUzQSUyRiUyRmNkbi5hdXRoMC5jb20lMkZhdmF0YXJzJTJGZXQucG5nIiwidXBkYXRlZF9hdCI6IjIwMjUtMTEtMThUMDc6NDE6NDEuMTI2WiIsImVtYWlsIjoiZXRhZG1pbkBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsImlzcyI6Imh0dHBzOi8vZGV2LXozMTNidWM1OHBsbzQ3dWIudXMuYXV0aDAuY29tLyIsImF1ZCI6IlBsY2JrOWdYRFRZa1lFeWhyZWtWY3BRZzZIMGVZanp2Iiwic3ViIjoiYXV0aDB8Njg0YTdhZjNjMTAzNTE1Y2MwN2JmMDUzIiwiaWF0IjoxNzYzNDUxNzA5LCJleHAiOjE3NjM0ODc3MDksInNpZCI6InI1QTFSbmlFSzZWaEREOVRqNHlZWms5Y3dzWGRPaGdpIiwibm9uY2UiOiJkamRyWTBkRFpWbFRWSEZQYTI5SllrbHBiRTV3Ums1WGEwWkdaRkZ0Y0RkZlNIWkNjekJLV1ZSR2F3PT0ifQ.AwI3elU4DI6TZfXHApCAhFTW5KlepznVqJ_nS99hcPP_mehMO0UTzWNMcuKCb5giWuwneAibu_-i2sfcpCs-XVAdubuxQ1OwqUAfdZtbjFmZWYtJtFLg-LshSDJZqZDBefGtBGQ4Ul3MXxXDWVXivVRgSYrB-IeJP2e8isc_arq_idHeSuJ2hXFslgjgvXeQM5LLaqNwYFHV4OdgTr3w8lQzBhTbItIcEvI8XZz2lsM-PQSbnvmITZORCDs1Y4CvN5oBk6CIZlbo04xqg0baE5PEvJDSDngIFR6UkTYT9zyRnY9gTsjqC6QiveD-Aeb2eek6iNh287TscrBwpYuVHg\",\"decodedToken\":{\"encoded\":{\"header\":\"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImtfVlJuZV9ZSDY1dVZrdmZxV3doSiJ9\",\"payload\":\"eyJnaXZlbl9uYW1lIjoiRVQiLCJmYW1pbHlfbmFtZSI6IkFkbWluIiwibmlja25hbWUiOiJldGFkbWluIiwibmFtZSI6ImV0YWRtaW5AZ21haWwuY29tIiwicGljdHVyZSI6Imh0dHBzOi8vcy5ncmF2YXRhci5jb20vYXZhdGFyLzJmZDIwMGM0NjJmMDRlOTQ4ZTEzYTg0MjJhZjAxNGQ5P3M9NDgwJnI9cGcmZD1odHRwcyUzQSUyRiUyRmNkbi5hdXRoMC5jb20lMkZhdmF0YXJzJTJGZXQucG5nIiwidXBkYXRlZF9hdCI6IjIwMjUtMTEtMThUMDc6NDE6NDEuMTI2WiIsImVtYWlsIjoiZXRhZG1pbkBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsImlzcyI6Imh0dHBzOi8vZGV2LXozMTNidWM1OHBsbzQ3dWIudXMuYXV0aDAuY29tLyIsImF1ZCI6IlBsY2JrOWdYRFRZa1lFeWhyZWtWY3BRZzZIMGVZanp2Iiwic3ViIjoiYXV0aDB8Njg0YTdhZjNjMTAzNTE1Y2MwN2JmMDUzIiwiaWF0IjoxNzYzNDUxNzA5LCJleHAiOjE3NjM0ODc3MDksInNpZCI6InI1QTFSbmlFSzZWaEREOVRqNHlZWms5Y3dzWGRPaGdpIiwibm9uY2UiOiJkamRyWTBkRFpWbFRWSEZQYTI5SllrbHBiRTV3Ums1WGEwWkdaRkZ0Y0RkZlNIWkNjekJLV1ZSR2F3PT0ifQ\",\"signature\":\"AwI3elU4DI6TZfXHApCAhFTW5KlepznVqJ_nS99hcPP_mehMO0UTzWNMcuKCb5giWuwneAibu_-i2sfcpCs-XVAdubuxQ1OwqUAfdZtbjFmZWYtJtFLg-LshSDJZqZDBefGtBGQ4Ul3MXxXDWVXivVRgSYrB-IeJP2e8isc_arq_idHeSuJ2hXFslgjgvXeQM5LLaqNwYFHV4OdgTr3w8lQzBhTbItIcEvI8XZz2lsM-PQSbnvmITZORCDs1Y4CvN5oBk6CIZlbo04xqg0baE5PEvJDSDngIFR6UkTYT9zyRnY9gTsjqC6QiveD-Aeb2eek6iNh287TscrBwpYuVHg\"},\"header\":{\"alg\":\"RS256\",\"typ\":\"JWT\",\"kid\":\"k_VRne_YH65uVkvfqWwhJ\"},\"claims\":{\"__raw\":\"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImtfVlJuZV9ZSDY1dVZrdmZxV3doSiJ9.eyJnaXZlbl9uYW1lIjoiRVQiLCJmYW1pbHlfbmFtZSI6IkFkbWluIiwibmlja25hbWUiOiJldGFkbWluIiwibmFtZSI6ImV0YWRtaW5AZ21haWwuY29tIiwicGljdHVyZSI6Imh0dHBzOi8vcy5ncmF2YXRhci5jb20vYXZhdGFyLzJmZDIwMGM0NjJmMDRlOTQ4ZTEzYTg0MjJhZjAxNGQ5P3M9NDgwJnI9cGcmZD1odHRwcyUzQSUyRiUyRmNkbi5hdXRoMC5jb20lMkZhdmF0YXJzJTJGZXQucG5nIiwidXBkYXRlZF9hdCI6IjIwMjUtMTEtMThUMDc6NDE6NDEuMTI2WiIsImVtYWlsIjoiZXRhZG1pbkBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsImlzcyI6Imh0dHBzOi8vZGV2LXozMTNidWM1OHBsbzQ3dWIudXMuYXV0aDAuY29tLyIsImF1ZCI6IlBsY2JrOWdYRFRZa1lFeWhyZWtWY3BRZzZIMGVZanp2Iiwic3ViIjoiYXV0aDB8Njg0YTdhZjNjMTAzNTE1Y2MwN2JmMDUzIiwiaWF0IjoxNzYzNDUxNzA5LCJleHAiOjE3NjM0ODc3MDksInNpZCI6InI1QTFSbmlFSzZWaEREOVRqNHlZWms5Y3dzWGRPaGdpIiwibm9uY2UiOiJkamRyWTBkRFpWbFRWSEZQYTI5SllrbHBiRTV3Ums1WGEwWkdaRkZ0Y0RkZlNIWkNjekJLV1ZSR2F3PT0ifQ.AwI3elU4DI6TZfXHApCAhFTW5KlepznVqJ_nS99hcPP_mehMO0UTzWNMcuKCb5giWuwneAibu_-i2sfcpCs-XVAdubuxQ1OwqUAfdZtbjFmZWYtJtFLg-LshSDJZqZDBefGtBGQ4Ul3MXxXDWVXivVRgSYrB-IeJP2e8isc_arq_idHeSuJ2hXFslgjgvXeQM5LLaqNwYFHV4OdgTr3w8lQzBhTbItIcEvI8XZz2lsM-PQSbnvmITZORCDs1Y4CvN5oBk6CIZlbo04xqg0baE5PEvJDSDngIFR6UkTYT9zyRnY9gTsjqC6QiveD-Aeb2eek6iNh287TscrBwpYuVHg\",\"given_name\":\"ET\",\"family_name\":\"Admin\",\"nickname\":\"etadmin\",\"name\":\"etadmin@gmail.com\",\"picture\":\"https://s.gravatar.com/avatar/2fd200c462f04e948e13a8422af014d9?s=480&r=pg&d=https%3A%2F%2Fcdn.auth0.com%2Favatars%2Fet.png\",\"updated_at\":\"2025-11-18T07:41:41.126Z\",\"email\":\"etadmin@gmail.com\",\"email_verified\":false,\"iss\":\"https://dev-z313buc58plo47ub.us.auth0.com/\",\"aud\":\"Plcbk9gXDTYkYEyhrekVcpQg6H0eYjzv\",\"sub\":\"auth0|684a7af3c103515cc07bf053\",\"iat\":1763451709,\"exp\":1763487709,\"sid\":\"r5A1RniEK6VhDD9Tj4yYZk9cwsXdOhgi\",\"nonce\":\"djdrY0dDZVlTVHFPa29JYklpbE5wRk5Xa0ZGZFFtcDdfSHZCczBKWVRGaw==\"},\"user\":{\"given_name\":\"ET\",\"family_name\":\"Admin\",\"nickname\":\"etadmin\",\"name\":\"etadmin@gmail.com\",\"picture\":\"https://s.gravatar.com/avatar/2fd200c462f04e948e13a8422af014d9?s=480&r=pg&d=https%3A%2F%2Fcdn.auth0.com%2Favatars%2Fet.png\",\"updated_at\":\"2025-11-18T07:41:41.126Z\",\"email\":\"etadmin@gmail.com\",\"email_verified\":false,\"sub\":\"auth0|684a7af3c103515cc07bf053\"}}}"
+        },
+        {
+          "name": "mj_auth0_token",
+          "value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImtfVlJuZV9ZSDY1dVZrdmZxV3doSiJ9.eyJnaXZlbl9uYW1lIjoiRVQiLCJmYW1pbHlfbmFtZSI6IkFkbWluIiwibmlja25hbWUiOiJldGFkbWluIiwibmFtZSI6ImV0YWRtaW5AZ21haWwuY29tIiwicGljdHVyZSI6Imh0dHBzOi8vcy5ncmF2YXRhci5jb20vYXZhdGFyLzJmZDIwMGM0NjJmMDRlOTQ4ZTEzYTg0MjJhZjAxNGQ5P3M9NDgwJnI9cGcmZD1odHRwcyUzQSUyRiUyRmNkbi5hdXRoMC5jb20lMkZhdmF0YXJzJTJGZXQucG5nIiwidXBkYXRlZF9hdCI6IjIwMjUtMTEtMThUMDc6NDE6NDEuMTI2WiIsImVtYWlsIjoiZXRhZG1pbkBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsImlzcyI6Imh0dHBzOi8vZGV2LXozMTNidWM1OHBsbzQ3dWIudXMuYXV0aDAuY29tLyIsImF1ZCI6IlBsY2JrOWdYRFRZa1lFeWhyZWtWY3BRZzZIMGVZanp2Iiwic3ViIjoiYXV0aDB8Njg0YTdhZjNjMTAzNTE1Y2MwN2JmMDUzIiwiaWF0IjoxNzYzNDUxNzA5LCJleHAiOjE3NjM0ODc3MDksInNpZCI6InI1QTFSbmlFSzZWaEREOVRqNHlZWms5Y3dzWGRPaGdpIiwibm9uY2UiOiJkamRyWTBkRFpWbFRWSEZQYTI5SllrbHBiRTV3Ums1WGEwWkdaRkZ0Y0RkZlNIWkNjekJLV1ZSR2F3PT0ifQ.AwI3elU4DI6TZfXHApCAhFTW5KlepznVqJ_nS99hcPP_mehMO0UTzWNMcuKCb5giWuwneAibu_-i2sfcpCs-XVAdubuxQ1OwqUAfdZtbjFmZWYtJtFLg-LshSDJZqZDBefGtBGQ4Ul3MXxXDWVXivVRgSYrB-IeJP2e8isc_arq_idHeSuJ2hXFslgjgvXeQM5LLaqNwYFHV4OdgTr3w8lQzBhTbItIcEvI8XZz2lsM-PQSbnvmITZORCDs1Y4CvN5oBk6CIZlbo04xqg0baE5PEvJDSDngIFR6UkTYT9zyRnY9gTsjqC6QiveD-Aeb2eek6iNh287TscrBwpYuVHg"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "rc::a",
+          "value": "ZGVna2U5eXoxODFw"
+        }
+      ]
+    }
+  ]
+}
